@@ -1,19 +1,19 @@
 {
   "username": "Varshith-eati",
-  "as_of": "2026-12-16",
-  "public_repos": 29,
+  "as_of": "2026-12-17",
+  "public_repos": 30,
   "followers": 8,
   "stars": 1,
-  "original_repos_analyzed": 26,
+  "original_repos_analyzed": 27,
   "languages": {
-    "JavaScript": 525878,
+    "JavaScript": 585813,
     "Python": 381594,
-    "TypeScript": 234932,
+    "TypeScript": 284405,
     "HTML": 173468,
-    "CSS": 151652,
-    "PowerShell": 3715,
-    "Batchfile": 769,
-    "Dockerfile": 256
+    "CSS": 163948,
+    "PowerShell": 4205,
+    "Batchfile": 1761,
+    "Dockerfile": 726
   },
   "language_scope": "Bytes of code in public, non-fork, non-archived repositories",
   "source": "https://api.github.com/users/Varshith-eati"
